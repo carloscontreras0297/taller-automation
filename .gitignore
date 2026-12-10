@@ -8,3 +8,7 @@ node_modules/
 /playwright/.auth/
 utils/functions/loginSetup/loginData/
 .env
+
+# AI
+.atl
+ab2.mjs
