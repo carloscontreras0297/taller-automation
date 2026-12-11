@@ -1,0 +1,10 @@
+[
+  {
+    "reportName": "Login page",
+    "a11yScore": 100
+  },
+  {
+    "reportName": "Inventory page",
+    "a11yScore": 100
+  }
+]
