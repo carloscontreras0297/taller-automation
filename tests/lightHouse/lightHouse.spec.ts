@@ -35,13 +35,13 @@ test.describe(`Audit Pages`, () => {
     test(`Audit login page @lighthouse`, async () => {
         await page.goto(pathUrls.sauceDemo.homePage().toString())
         await page.waitForLoadState('domcontentloaded')
-        auditResults = await lighthouseAudit(port, page, `${portalPage} Users Page`)
+        auditResults = await lighthouseAudit(port, page, `Login page`)
     })
 
     test(`Audit inventory page @lighthouse`, async () => {
         await loginStandardUser(page);
         await page.goto(pathUrls.sauceDemo.inventory().toString())
         await page.waitForLoadState('domcontentloaded')
-        auditResults = await lighthouseAudit(port, page, `${portalPage} Invites Page`)
+        auditResults = await lighthouseAudit(port, page, `Inventory page`)
     })
 })

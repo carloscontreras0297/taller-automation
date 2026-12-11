@@ -1,7 +1,13 @@
 {
+  "reportFormat": "CTRF",
+  "specVersion": "0.3.0",
+  "reportId": "b777339d-d896-424a-8f48-ee5b669e7b5a",
+  "timestamp": "2026-12-11T01:07:39.272Z",
+  "generatedBy": "playwright-ctrf-json-reporter",
   "results": {
     "tool": {
-      "name": "playwright"
+      "name": "playwright",
+      "version": "1.66.0"
     },
     "summary": {
       "tests": 10,
@@ -10,17 +16,21 @@
       "pending": 0,
       "skipped": 0,
       "other": 0,
-      "start": 1763167869260,
-      "stop": 1763167892691,
-      "suites": 0
+      "start": 1796951260203,
+      "stop": 1796951275222,
+      "duration": 15019,
+      "suites": 7
     },
     "tests": [
       {
+        "testId": "ac068d640597a85c2fe6-5f28ecee81a2a74cf60a",
+        "executionId": "9a2217fd-378a-4c42-984a-354f723cb008",
+        "attemptId": "a0d042bf-4849-41d0-bd50-c53a768e8107",
         "name": "Obtain users list @ApiTest",
         "status": "passed",
-        "duration": 850,
-        "start": 1763167870,
-        "stop": 1763167871,
+        "duration": 11761,
+        "start": 1796951260832,
+        "stop": 1796951272593,
         "rawStatus": "passed",
         "tags": [
           "@ApiTest"
@@ -28,28 +38,34 @@
         "type": "e2e",
         "filePath": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\tests\\api\\apiTest.spec.ts",
         "retries": 0,
+        "threadId": "worker-0",
         "flaky": false,
         "steps": [],
-        "suite": "standardUserTestCases > api\\apiTest.spec.ts > API TEST CASES",
+        "suite": [
+          "standardUserTestCases",
+          "api\\apiTest.spec.ts",
+          "API TEST CASES"
+        ],
         "attachments": [
           {
+            "attachmentId": "119c2698-362e-47ac-bd14-75dcde8a2035",
             "name": "trace",
             "contentType": "application/zip",
             "path": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\test-results\\api-apiTest-API-TEST-CASES-Obtain-users-list-ApiTest-standardUserTestCases\\trace.zip"
           }
         ],
         "stdout": [],
-        "stderr": [],
-        "extra": {
-          "annotations": []
-        }
+        "stderr": []
       },
       {
+        "testId": "ac068d640597a85c2fe6-fea6ffa8646b1dc00152",
+        "executionId": "96b6a800-9570-4c3e-9ea9-447e1544e4a9",
+        "attemptId": "c1fa8bab-6f18-4cfb-91d1-983bfda3a39f",
         "name": "Create a user @ApiTest",
         "status": "passed",
-        "duration": 896,
-        "start": 1763167870,
-        "stop": 1763167871,
+        "duration": 11764,
+        "start": 1796951260802,
+        "stop": 1796951272566,
         "rawStatus": "passed",
         "tags": [
           "@ApiTest"
@@ -57,28 +73,34 @@
         "type": "e2e",
         "filePath": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\tests\\api\\apiTest.spec.ts",
         "retries": 0,
+        "threadId": "worker-1",
         "flaky": false,
         "steps": [],
-        "suite": "standardUserTestCases > api\\apiTest.spec.ts > API TEST CASES",
+        "suite": [
+          "standardUserTestCases",
+          "api\\apiTest.spec.ts",
+          "API TEST CASES"
+        ],
         "attachments": [
           {
+            "attachmentId": "84ce91b5-32d6-4de4-848e-9fe600e694a1",
             "name": "trace",
             "contentType": "application/zip",
             "path": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\test-results\\api-apiTest-API-TEST-CASES-Create-a-user-ApiTest-standardUserTestCases\\trace.zip"
           }
         ],
         "stdout": [],
-        "stderr": [],
-        "extra": {
-          "annotations": []
-        }
+        "stderr": []
       },
       {
+        "testId": "ac068d640597a85c2fe6-404a1952a0f647ab7e87",
+        "executionId": "34505d44-9ce3-450e-912b-b1eb2856d845",
+        "attemptId": "f318e762-8721-47aa-bdc0-bbf277535181",
         "name": "Delete a user @ApiTest",
         "status": "passed",
-        "duration": 1114,
-        "start": 1763167870,
-        "stop": 1763167871,
+        "duration": 11965,
+        "start": 1796951260805,
+        "stop": 1796951272770,
         "rawStatus": "passed",
         "tags": [
           "@ApiTest"
@@ -86,28 +108,34 @@
         "type": "e2e",
         "filePath": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\tests\\api\\apiTest.spec.ts",
         "retries": 0,
+        "threadId": "worker-2",
         "flaky": false,
         "steps": [],
-        "suite": "standardUserTestCases > api\\apiTest.spec.ts > API TEST CASES",
+        "suite": [
+          "standardUserTestCases",
+          "api\\apiTest.spec.ts",
+          "API TEST CASES"
+        ],
         "attachments": [
           {
+            "attachmentId": "89b1937e-3651-4f45-aedc-d5af0dda7403",
             "name": "trace",
             "contentType": "application/zip",
             "path": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\test-results\\api-apiTest-API-TEST-CASES-Delete-a-user-ApiTest-standardUserTestCases\\trace.zip"
           }
         ],
         "stdout": [],
-        "stderr": [],
-        "extra": {
-          "annotations": []
-        }
+        "stderr": []
       },
       {
+        "testId": "6e7c2e7beb877602ec16-c1637a89d380d5491383",
+        "executionId": "5156e0d0-f89f-4464-a03a-ec7e572bc67a",
+        "attemptId": "b5f911be-4921-4287-a588-92b6dab12d70",
         "name": "Audit login page @lighthouse",
         "status": "passed",
-        "duration": 20143,
-        "start": 1763167871,
-        "stop": 1763167891,
+        "duration": 11055,
+        "start": 1796951262042,
+        "stop": 1796951273097,
         "rawStatus": "passed",
         "tags": [
           "@lighthouse"
@@ -115,28 +143,37 @@
         "type": "e2e",
         "filePath": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\tests\\lightHouse\\lightHouse.spec.ts",
         "retries": 0,
+        "threadId": "worker-3",
         "flaky": false,
         "steps": [],
-        "suite": "standardUserTestCases > lightHouse\\lightHouse.spec.ts > Audit Pages",
+        "suite": [
+          "standardUserTestCases",
+          "lightHouse\\lightHouse.spec.ts",
+          "Audit Pages"
+        ],
         "attachments": [
           {
+            "attachmentId": "a52b4746-8306-46da-9d95-6835c52a99f5",
             "name": "trace",
             "contentType": "application/zip",
             "path": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\test-results\\lightHouse-lightHouse-Audi-fd429-Audit-login-page-lighthouse-standardUserTestCases\\trace.zip"
           }
         ],
         "stdout": [],
-        "stderr": [],
-        "extra": {
-          "annotations": []
-        }
+        "stderr": [
+          "[lighthouse] Login page - best-practices: 96 (expected >= 100)\n",
+          "[lighthouse] Login page - seo: 63 (expected >= 100)\n"
+        ]
       },
       {
+        "testId": "6e7c2e7beb877602ec16-53b941048daa46b9fd98",
+        "executionId": "42dd5cb0-8406-4aa5-a752-1af916cb13a0",
+        "attemptId": "9cd39da1-cc08-43da-aa3e-fa0cae5ce194",
         "name": "Audit inventory page @lighthouse",
         "status": "passed",
-        "duration": 21026,
-        "start": 1763167871,
-        "stop": 1763167892,
+        "duration": 12875,
+        "start": 1796951262044,
+        "stop": 1796951274919,
         "rawStatus": "passed",
         "tags": [
           "@lighthouse"
@@ -144,28 +181,37 @@
         "type": "e2e",
         "filePath": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\tests\\lightHouse\\lightHouse.spec.ts",
         "retries": 0,
+        "threadId": "worker-4",
         "flaky": false,
         "steps": [],
-        "suite": "standardUserTestCases > lightHouse\\lightHouse.spec.ts > Audit Pages",
+        "suite": [
+          "standardUserTestCases",
+          "lightHouse\\lightHouse.spec.ts",
+          "Audit Pages"
+        ],
         "attachments": [
           {
+            "attachmentId": "cae0bbff-a2cd-4547-a161-c4f98ce1a62e",
             "name": "trace",
             "contentType": "application/zip",
             "path": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\test-results\\lightHouse-lightHouse-Audi-5db66-t-inventory-page-lighthouse-standardUserTestCases\\trace.zip"
           }
         ],
         "stdout": [],
-        "stderr": [],
-        "extra": {
-          "annotations": []
-        }
+        "stderr": [
+          "[lighthouse] Inventory page - best-practices: 96 (expected >= 100)\n",
+          "[lighthouse] Inventory page - seo: 66 (expected >= 100)\n"
+        ]
       },
       {
+        "testId": "d77864263e9828a4eace-7e1e2ba4f20d5d1c8dc3",
+        "executionId": "c6b92807-4af7-439d-b6e5-210f17a1acde",
+        "attemptId": "1f3033ab-1d5d-4203-890d-c85f1c04090a",
         "name": "Inventory page shows products after login @UITest",
         "status": "passed",
-        "duration": 2827,
-        "start": 1763167870,
-        "stop": 1763167873,
+        "duration": 2895,
+        "start": 1796951260919,
+        "stop": 1796951263814,
         "rawStatus": "passed",
         "tags": [
           "@UITest"
@@ -173,28 +219,34 @@
         "type": "e2e",
         "filePath": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\tests\\ui\\uiTests.spec.ts",
         "retries": 0,
+        "threadId": "worker-5",
         "flaky": false,
         "steps": [],
-        "suite": "standardUserTestCases > ui\\uiTests.spec.ts > UI TEST CASES",
+        "suite": [
+          "standardUserTestCases",
+          "ui\\uiTests.spec.ts",
+          "UI TEST CASES"
+        ],
         "attachments": [
           {
+            "attachmentId": "50a65de4-1a00-4ca6-b0f9-126fffb80abc",
             "name": "trace",
             "contentType": "application/zip",
             "path": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\test-results\\ui-uiTests-UI-TEST-CASES-I-34ff2-products-after-login-UITest-standardUserTestCases\\trace.zip"
           }
         ],
         "stdout": [],
-        "stderr": [],
-        "extra": {
-          "annotations": []
-        }
+        "stderr": []
       },
       {
+        "testId": "d77864263e9828a4eace-5a60aa6da9bff619c369",
+        "executionId": "56fca451-bd66-4d09-a5dd-edc4afef7c13",
+        "attemptId": "bb36b504-43cd-4338-b1d4-7f223f62b602",
         "name": "All inventory items have a name and price @UITest",
         "status": "passed",
-        "duration": 2393,
-        "start": 1763167873,
-        "stop": 1763167876,
+        "duration": 1777,
+        "start": 1796951264381,
+        "stop": 1796951266158,
         "rawStatus": "passed",
         "tags": [
           "@UITest"
@@ -202,28 +254,34 @@
         "type": "e2e",
         "filePath": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\tests\\ui\\uiTests.spec.ts",
         "retries": 0,
+        "threadId": "worker-5",
         "flaky": false,
         "steps": [],
-        "suite": "standardUserTestCases > ui\\uiTests.spec.ts > UI TEST CASES",
+        "suite": [
+          "standardUserTestCases",
+          "ui\\uiTests.spec.ts",
+          "UI TEST CASES"
+        ],
         "attachments": [
           {
+            "attachmentId": "a1e0a7bd-7876-4c79-80d1-0abeb72084e4",
             "name": "trace",
             "contentType": "application/zip",
             "path": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\test-results\\ui-uiTests-UI-TEST-CASES-A-1fda5-ave-a-name-and-price-UITest-standardUserTestCases\\trace.zip"
           }
         ],
         "stdout": [],
-        "stderr": [],
-        "extra": {
-          "annotations": []
-        }
+        "stderr": []
       },
       {
+        "testId": "d77864263e9828a4eace-4808b2a4ab1356d6e217",
+        "executionId": "6735acbd-7680-49a1-832f-5638f852ff75",
+        "attemptId": "cd894b07-8bc0-4f08-9dfe-5d4da62ad4ac",
         "name": "Each item has an \"Add to Cart\" button @UITest",
         "status": "passed",
-        "duration": 2056,
-        "start": 1763167876,
-        "stop": 1763167878,
+        "duration": 1498,
+        "start": 1796951266383,
+        "stop": 1796951267881,
         "rawStatus": "passed",
         "tags": [
           "@UITest"
@@ -231,28 +289,34 @@
         "type": "e2e",
         "filePath": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\tests\\ui\\uiTests.spec.ts",
         "retries": 0,
+        "threadId": "worker-5",
         "flaky": false,
         "steps": [],
-        "suite": "standardUserTestCases > ui\\uiTests.spec.ts > UI TEST CASES",
+        "suite": [
+          "standardUserTestCases",
+          "ui\\uiTests.spec.ts",
+          "UI TEST CASES"
+        ],
         "attachments": [
           {
+            "attachmentId": "3d83469d-a408-410b-898a-96bf5889978e",
             "name": "trace",
             "contentType": "application/zip",
             "path": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\test-results\\ui-uiTests-UI-TEST-CASES-E-ca8a4-n-Add-to-Cart-button-UITest-standardUserTestCases\\trace.zip"
           }
         ],
         "stdout": [],
-        "stderr": [],
-        "extra": {
-          "annotations": []
-        }
+        "stderr": []
       },
       {
+        "testId": "d77864263e9828a4eace-ebf617c8d0ec952e00eb",
+        "executionId": "2dd30c5d-7f70-49e8-bb4c-930a0b159b98",
+        "attemptId": "d457e420-c672-4be8-b033-9631d75911e7",
         "name": "User can add and remove an item from cart @UITest",
         "status": "passed",
-        "duration": 2083,
-        "start": 1763167878,
-        "stop": 1763167880,
+        "duration": 1512,
+        "start": 1796951267987,
+        "stop": 1796951269499,
         "rawStatus": "passed",
         "tags": [
           "@UITest"
@@ -260,28 +324,34 @@
         "type": "e2e",
         "filePath": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\tests\\ui\\uiTests.spec.ts",
         "retries": 0,
+        "threadId": "worker-5",
         "flaky": false,
         "steps": [],
-        "suite": "standardUserTestCases > ui\\uiTests.spec.ts > UI TEST CASES",
+        "suite": [
+          "standardUserTestCases",
+          "ui\\uiTests.spec.ts",
+          "UI TEST CASES"
+        ],
         "attachments": [
           {
+            "attachmentId": "f5d9cec5-8e0f-4442-bec5-6b82eb970aec",
             "name": "trace",
             "contentType": "application/zip",
             "path": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\test-results\\ui-uiTests-UI-TEST-CASES-U-8bc1e-ve-an-item-from-cart-UITest-standardUserTestCases\\trace.zip"
           }
         ],
         "stdout": [],
-        "stderr": [],
-        "extra": {
-          "annotations": []
-        }
+        "stderr": []
       },
       {
+        "testId": "d77864263e9828a4eace-1cd62f8d92f75386d644",
+        "executionId": "8e350ecb-7b4b-44e5-b7a0-f669d9248fef",
+        "attemptId": "3b26dc49-5c69-4f61-b648-3c5dcc1bc350",
         "name": "User can add a product to the cart and navigate to it @UITest",
         "status": "passed",
-        "duration": 2238,
-        "start": 1763167880,
-        "stop": 1763167882,
+        "duration": 1365,
+        "start": 1796951269581,
+        "stop": 1796951270946,
         "rawStatus": "passed",
         "tags": [
           "@UITest"
@@ -289,21 +359,24 @@
         "type": "e2e",
         "filePath": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\tests\\ui\\uiTests.spec.ts",
         "retries": 0,
+        "threadId": "worker-5",
         "flaky": false,
         "steps": [],
-        "suite": "standardUserTestCases > ui\\uiTests.spec.ts > UI TEST CASES",
+        "suite": [
+          "standardUserTestCases",
+          "ui\\uiTests.spec.ts",
+          "UI TEST CASES"
+        ],
         "attachments": [
           {
+            "attachmentId": "a7c2a865-54ac-43fc-8e6d-1006ae912fcf",
             "name": "trace",
             "contentType": "application/zip",
             "path": "C:\\Users\\prouser\\Documents\\GitHub\\taller-automation\\test-results\\ui-uiTests-UI-TEST-CASES-U-594a2-t-and-navigate-to-it-UITest-standardUserTestCases\\trace.zip"
           }
         ],
         "stdout": [],
-        "stderr": [],
-        "extra": {
-          "annotations": []
-        }
+        "stderr": []
       }
     ]
   }

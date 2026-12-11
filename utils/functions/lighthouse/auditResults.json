@@ -1,10 +1,10 @@
 [
   {
-    "reportName": "Sauce Demo Users Page",
+    "reportName": "Login page",
     "a11yScore": 100
   },
   {
-    "reportName": "Sauce Demo Invites Page",
-    "a11yScore": 94
+    "reportName": "Inventory page",
+    "a11yScore": 100
   }
 ]

@@ -2,6 +2,11 @@ import { APIRequestContext, expect } from '@playwright/test';
 import { pathUrls } from "../utils/functions/pathUrls";
 import { apiKeys } from '../utils/functions/obtainCredential';
 
+// Playwright >= 1.66 waits for both the IPv4 and IPv6 DNS lookups before connecting.
+// On networks where the IPv6 (AAAA) lookup is slow (~11s) the first request of every
+// new request context is slow, so the timeout must cover it.
+const API_TIMEOUT_MS = 20000;
+
 export class ApiControllerApi {
     constructor(private request: APIRequestContext) { }
 
@@ -15,7 +20,7 @@ export class ApiControllerApi {
                 'Content-Type': 'application/json',
                 'x-api-key': apiKeys.reqResApi.apiKey,
             },
-            timeout: 2000,
+            timeout: API_TIMEOUT_MS,
             failOnStatusCode: true,
         });
         return {
@@ -37,7 +42,7 @@ export class ApiControllerApi {
                 'Content-Type': 'application/json',
                 'x-api-key': apiKeys.reqResApi.apiKey,
             },
-            timeout: 3000,
+            timeout: API_TIMEOUT_MS,
             failOnStatusCode: true,
         });
         return {
@@ -54,7 +59,7 @@ export class ApiControllerApi {
             headers: {
                 'x-api-key': apiKeys.reqResApi.apiKey,
             },
-            timeout: 3000,
+            timeout: API_TIMEOUT_MS,
             failOnStatusCode: true,
         });
         return {
