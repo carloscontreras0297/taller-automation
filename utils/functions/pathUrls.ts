@@ -11,5 +11,9 @@ export const pathUrls = {
         inventory: () => new URL("/inventory.html", process.env.UI_BASE_URL),
         LoginPage: () => new URL("/login", process.env.UI_BASE_URL),
         homePage: () => new URL("/", process.env.UI_BASE_URL),
-    }
+    },
+    viaPath: {
+        LoginPage: () => new URL("/login", process.env.UI_BASE_URL),
+        homePage: () => new URL("/", process.env.UI_BASE_URL),
+    },    
 }

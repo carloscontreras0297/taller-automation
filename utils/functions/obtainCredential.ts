@@ -14,3 +14,19 @@ export const apiKeys = {
         apiKey: process.env.REQRES_API_KEY || '',
     }
 }
+
+export const via_path_ubuntu_server_username = (): string | undefined => {
+    return process.env.VIA_PATH_UBUNTU_SERVER_USERNAME
+}
+
+export const via_path_ubuntu_server_password = (): string | undefined => {
+    return process.env.VIA_PATH_UBUNTU_SERVER_PASSWORD
+}
+
+export const via_path_windows_server_username = (): string | undefined => {
+    return process.env.VIA_PATH_WINDOWS_SERVER_USERNAME
+}
+
+export const via_path_windows_server_password = (): string | undefined => {
+    return process.env.VIA_PATH_WINDOWS_SERVER_PASSWORD
+}

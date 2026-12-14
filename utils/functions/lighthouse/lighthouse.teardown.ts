@@ -5,7 +5,6 @@ import {test} from '@playwright/test';
 
 // Function to get the current directory name in ESM
 const getCurrentDirname = () => {
-    // @ts-ignore
     const __filename = fileURLToPath(import.meta.url);
     return path.dirname(__filename);
 };

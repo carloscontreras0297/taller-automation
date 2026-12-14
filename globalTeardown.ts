@@ -20,7 +20,7 @@ async function globalTeardown() {
     const results = JSON.parse(fs.readFileSync(resultsFilePath, 'utf8'));
     let tableData: any[];
     tableData = [];
-    results.forEach(result => {
+    results.forEach((result: { reportName: string; a11yScore: number }) => {
         tableData.push({ Page: `${result.reportName}`, Score: `${result.a11yScore}%`});
     });
 

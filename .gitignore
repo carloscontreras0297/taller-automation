@@ -12,3 +12,6 @@ utils/functions/loginSetup/loginData/
 # AI
 .atl
 ab2.mjs
+
+# IDE
+.idea

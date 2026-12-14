@@ -3,7 +3,6 @@ import {Page} from '@playwright/test'
 import desktopConfig from 'lighthouse/core/config/desktop-config.js'
 import {ReportGenerator} from 'lighthouse/report/generator/report-generator.js'
 import * as fs from 'fs'
-// @ts-ignore
 import path from "path";
 
 export type Thresholds = Record<string, number>
@@ -51,7 +50,8 @@ export async function lighthouseAudit(
 
     const a11yScoreRaw = lhr.categories.accessibility.score
     const a11yScore = typeof a11yScoreRaw === 'number' ? a11yScoreRaw * 100 : 0
-    const htmlReport = ReportGenerator.generateReport(lhr, 'html')
+    // The 'html' format always yields a single string (the typings also allow string[] for 'csv'/'json').
+    const htmlReport = ReportGenerator.generateReport(lhr, 'html') as string
 
     try {
         const dir = './reports/lighthouse-report/';
@@ -60,7 +60,6 @@ export async function lighthouseAudit(
         }
 
         const filePath = path.join(dir, `${a11yScore}% ${reportName}.html`);
-        // @ts-ignore
         fs.writeFileSync(filePath, htmlReport);
     } catch (error) {
         console.error("Error writing file:", error);
